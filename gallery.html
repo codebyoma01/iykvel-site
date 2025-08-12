@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery — IYKVEL GLOBAL LIMITED</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">IYKVEL GLOBAL LIMITED</a>
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="wall-tiles.html">Products ▾</a>
+            <ul class="dropdown">
+              <li><a href="wall-tiles.html">Wall Tiles</a></li>
+              <li><a href="floor-tiles.html">Floor Tiles</a></li>
+              <li><a href="marble-special.html">Marble & Special</a></li>
+            </ul>
+          </li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="call-btn" href="tel:07037177566">07037177566</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>Gallery & Inspiration</h1>
+        <div class="gallery-grid">
+          <img src="https://www.nerangtiles.com.au/uploads/5/5/1/2/55123221/339998058-1290453828488315-7163759094601813031-n_orig.jpg" alt="Project 1">
+          <img src="project2.JPG" alt="Project 2">
+          <img src="images/gallery.JPG" alt="Project 3">
+          <img src="images/WhatsApp Image 2025-08-12 at 11.39.27 PM.jpeg" alt="Project 4">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>©️ <span id="year"></span> IYKVEL GLOBAL LIMITED</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/script.js"></script>
+</body>
+</html>

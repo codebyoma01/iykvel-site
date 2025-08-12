@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Granite & Marble Floor Tiles — IYKVEL GLOBAL LIMITED</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">IYKVEL GLOBAL LIMITED</a>
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="wall-tiles.html">Products ▾</a>
+            <ul class="dropdown">
+              <li><a href="wall-tiles.html">Wall Tiles</a></li>
+              <li><a href="floor-tiles.html">Floor Tiles</a></li>
+              <li><a href="marble-special.html" class="active">Granite & Marble</a></li>
+            </ul>
+          </li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="call-btn" href="tel:07037177566">07037177566</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>Granite & Marble Floor Tiles</h1>
+        <p class="muted">Premium granite, marble, and large format floor tiles in various sizes. Contact us for the best prices.</p>
+
+        <section class="section products-section">
+          <div class="container">
+            <div class="product-grid">
+              
+              <div class="product-card" data-name="60x60 Granite Tile">
+                <img src="images/WhatsApp Image 2025-08-12 at 11.35.52 PM.jpeg" alt="60x60 Granite Tile">
+                <h3>60×60 — Granite Marble</h3>
+                <div class="meta">Coverage: 1.44 m² per carton</div>
+                <div class="actions">
+                  <a class="btn-order" href="tel:07037177566">Call</a>
+                  <button class="btn-quote" onclick="requestQuoteCard(this)">Request Quote</button>
+                </div>
+              </div>
+
+              <div class="product-card" data-name="60x120 Marble Tile">
+                <img src="images/WhatsApp Image 2025-08-12 at 10.53.30 PM.jpeg" alt="60x120 Marble Tile">
+                <h3>60×120 — Granite Marble</h3>
+                <div class="meta">Coverage: 2.16 m² per carton</div>
+                <div class="actions">
+                  <a class="btn-order" href="tel:07037177566">Call</a>
+                  <button class="btn-quote" onclick="requestQuoteCard(this)">Request Quote</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>©️ <span id="year"></span> IYKVEL GLOBAL LIMITED</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function requestQuoteCard(button){
+      const card = button.closest('.product-card');
+      const name = card ? card.dataset.name : '';
+      const phoneIntl = '2347037177566';
+      const message = `Hello IYKVEL, I'm interested in the ${name}. Please send price, availability and delivery to Dei-Dei, Abuja. Thanks.`;
+      window.open('https://wa.me/' + phoneIntl + '?text=' + encodeURIComponent(message), '_blank');
+    }
+  </script>
+</body>
+</html>
